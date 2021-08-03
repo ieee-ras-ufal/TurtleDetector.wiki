@@ -12,6 +12,8 @@ Percebeu-se que essa base de dados não se faz interessante para o prosseguiment
 
 Foram coletadas imagens a partir do voo de drones sobre o mar, visando registrar imagens que contenham embarcações e tartarugas. O drone contém uma câmera de alta resolução (>4000px).
 
+[Link da base de dados](https://drive.google.com/drive/folders/17GnAHuw_v8hmKHprkiS6AGMcYXxarQ_A?usp=sharing)
+
 ## Desenvolvimento de um script que corte as imagens em subimagens
 
 Devido ao fato das imagens obtidas pelo drone apresentarem uma alta resolução, fez-se necessário o recorte dessas imagens em subimagens, que apresentem uma resolução mais interessante para o treinamento de um modelo de redes neurais. Desta forma, foi elaborado um script capaz de recortar as imagens contidas em uma pasta a partir de um valor pré-definido de colunas e linhas, que são passados como parâmetro.
